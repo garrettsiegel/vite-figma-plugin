@@ -178,3 +178,5 @@ before adding editor types, permissions, capabilities, or domains.
 
 MIT. See [LICENSE](LICENSE). Fork it, use GitHub's template flow, or adapt it for
 commercial and private plugins.
+
+Template by [Garrett Siegel](https://garrettsiegel.com/).
